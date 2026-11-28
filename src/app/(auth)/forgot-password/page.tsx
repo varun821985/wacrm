@@ -15,7 +15,7 @@ import {
   CardTitle,
 } from "@/components/ui/card";
 import { MessageSquare, CheckCircle, ArrowLeft } from "lucide-react";
-
+//comment added by Varun G - 28th Nov 2027
 export default function ForgotPasswordPage() {
   const t = useTranslations("ForgotPasswordPage");
   const [email, setEmail] = useState("");
